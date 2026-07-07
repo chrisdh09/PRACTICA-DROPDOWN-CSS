@@ -1,0 +1,17 @@
+@charset "UTF-8";
+/* ESTRUCTURA BASE */
+.dropdown {
+  /* TODO: Define la posición para que actúe de ancla */
+}
+
+.dropdown-content {
+  /* TODO: Oculta este elemento */
+  /* TODO: Define la posición absoluta para que flote */
+}
+
+/* INTERACTIVIDAD */
+.dropdown:hover .dropdown-content {
+  /* TODO: Escribe la regla para mostrar el contenido al hacer hover */
+}
+
+/*# sourceMappingURL=styles.css.map */
